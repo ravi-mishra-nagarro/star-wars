@@ -1,0 +1,36 @@
+.container{
+    padding: 2rem;
+    width: 100%;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+.userInfo{
+    display: flex;
+    gap: 1rem;
+    font-size: 0.9rem;
+}
+.seachInput{
+    padding: 0.5rem;
+    width: 50%;
+    height: 2rem;
+    font-size: 1rem;
+}
+.searchWrapper{
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+.planetsGrid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.planetDetails{
+    margin-top: 2rem;
+    width: 30%;
+}

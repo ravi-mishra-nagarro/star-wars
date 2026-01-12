@@ -1,0 +1,25 @@
+.card {
+  border: 1px dotted #ddd;
+  padding: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.barContainer {
+  height: 8px;
+  background: #eee;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+.bar {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #4caf50,
+    #ff9800,
+    #f44336
+  );
+  transition: width 0.3s ease;
+}
